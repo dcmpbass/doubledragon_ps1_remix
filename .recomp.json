@@ -1,0 +1,14 @@
+{
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "game": "Double Dragon",
+  "system": "PS1",
+  "type": "decomp",
+  "status": "paused",
+  "project": "doubledragon_ps1_remix",
+  "toolchain": "splat",
+  "original": {
+    "region": "Japan",
+    "serial": "SLPS-00191"
+  },
+  "notes": "Matching progress is 25.64% bytes · 1,746/2,796 functions as of December 3, 2026. Work on the listed target is paused. Splat is the planned export layout."
+}
